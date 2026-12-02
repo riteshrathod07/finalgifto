@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#170d2c">
+  <title>BDAY PARTY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="stars"></div>
+  <div class="topbar">
+    <span>✨ JEEVIKA</span>
+    <span id="score">⭐ 0</span>
+  </div>
+
+  <main>
+
+    <!-- START SCREEN -->
+    <section id="start" class="screen active">
+      <div class="orb">🎀</div>
+      <p class="eyebrow">ONLY FOR MY SPECIAL PRINCESS</p>
+      <h1>LEVEL <span>18</span><br>UNLOCKED!</h1>
+      <h2>HAPPY BIRTHDAY JEEVIKA</h2>
+      <p class="sub">Your birthday adventure starts now.</p>
+      <div class="name-tag">MY EVERYTHING: JEEVIKA</div>
+      <button class="main-btn" onclick="startGame()">START THE GAME 🚀</button>
+      <p class="tiny">WARNING: EXTREME AMOUNTS OF FUN AHEAD</p>
+    </section>
+
+    <!-- BALLOON GAME -->
+    <section id="balloons" class="screen">
+      <p class="eyebrow">LEVEL 01 / 04</p>
+      <h1>POP THE<br><span>BALLOONS!</span></h1>
+      <p class="sub">Pop all 10 balloons to unlock your next surprise.</p>
+      <div class="progress"><div id="balloonProgress"></div></div>
+      <h2 id="balloonCount">0 / 10 POPPED</h2>
+      <div id="balloonArena"></div>
+      <p class="tiny">TAP EVERY BALLOON 👆</p>
+    </section>
+
+    <!-- CAKE GAME -->
+    <section id="cake" class="screen">
+      <p class="eyebrow">LEVEL 02 / 04</p>
+      <h1>THE BIG<br><span>CAKE MOMENT!</span></h1>
+      <p class="sub">18 candles. One birthday girl. One magical wish.</p>
+
+      <div class="cake-scene">
+        <div class="cake">
+          <div class="candles" id="candles"></div>
+          <div class="cake-top"></div>
+          <div class="cake-layer layer-one"></div>
+          <div class="cake-layer layer-two"></div>
+          <div class="cake-base"></div>
+        </div>
+      </div>
+
+      <h2 id="candleCount">18 CANDLES LEFT 🕯️</h2>
+      <button class="main-btn" id="blowBtn" onclick="blowCandles()">💨 BLOW OUT THE CANDLES</button>
+      <p class="tiny">MAKE A WISH FIRST!</p>
+    </section>
+
+    <!-- GIFT GAME -->
+    <section id="gift" class="screen">
+      <p class="eyebrow">LEVEL 03 / 04</p>
+      <h1>UNLOCK YOUR<br><span>MYSTERY GIFT!</span></h1>
+      <p class="sub">A birthday surprise is waiting inside...</p>
+
+      <div class="gift-box" id="giftBox" onclick="openGift()">
+        <div class="gift-emoji">🎁</div>
+        <p>TAP TO OPEN</p>
+      </div>
+
+      <div id="giftReveal" class="hidden">
+        <div class="big-surprise">💎</div>
+        <h2>LEGENDARY ITEM UNLOCKED!</h2>
+        <p>Achievement unlocked: Being absolutely one of a kind.</p>
+        <p class="sub">Rarity: 1 in 8 billion ✨</p>
+        <button class="main-btn" onclick="finishGift()">CLAIM REWARD 🏆</button>
+      </div>
+    </section>
+
+    <!-- FINAL PARTY -->
+    <section id="final" class="screen">
+      <div class="trophy">🏆</div>
+      <p class="eyebrow">ALL LEVELS COMPLETED</p>
+      <h1>HAPPY 18TH<br><span>JEEVIKA!</span></h1>
+
+      <div class="final-card">
+        <div class="final-cake">🎂</div>
+        <h2>YOU ARE THE MAIN CHARACTER OF OURR LIFEE BABYYYY!</h2>
+        <p>18 YEARS OF BEING AMAZING HUMAN BEING AND MY CUTIEPIE.</p>
+        <p>HAPPY BIRTHDAYY TO YOU I LOVE YOU ALOT MORE THAN ANYTHING JAANUUU.</p>
+        <div class="stats">
+          <div><strong>18</strong><small>YEARS</small></div>
+          <div><strong>∞</strong><small>CUTENESSSS</small></div>
+          <div><strong>BEAUTY</strong><small>QUEEN</small></div>
+        </div>
+      </div>
+
+      <h2 class="rainbow">I LOVE YOU ALOT, BIRTHDAY GIRL! 💖</h2>
+      <button class="main-btn" onclick="celebrate()">CELEBRATE AGAIN 🎉</button>
+      <p class="tiny">GAME COMPLETED • PRINCESS JEEVIKA • LEVEL 18</p>
+    </section>
+
+  </main>
+
+  <div id="toast"></div>
+  <script src="game.js"></script>
+</body>
+</html>
